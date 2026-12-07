@@ -19,3 +19,6 @@
 
 ## 2026-12-03 18:05 UTC
 - Heartbeat gap: no successful run since 2026-12-02T16:03:41.804463+00:00 (26h).
+
+## 2026-12-07 01:50 UTC
+- Weekly summary: equity $10,000.00 (+0.00% since start), taker-shadow $10,000.00, positions: none (cash).
