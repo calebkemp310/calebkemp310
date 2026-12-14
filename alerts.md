@@ -22,3 +22,6 @@
 
 ## 2026-12-07 01:50 UTC
 - Weekly summary: equity $10,000.00 (+0.00% since start), taker-shadow $10,000.00, positions: none (cash).
+
+## 2026-12-14 00:47 UTC
+- Weekly summary: equity $10,000.00 (+0.00% since start), taker-shadow $10,000.00, positions: none (cash).
