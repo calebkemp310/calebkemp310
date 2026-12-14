@@ -393,3 +393,6 @@
 {"block_entries": false, "equity": 10000.0, "mode": "ok", "peak": 10000.0, "prices": {"BTC-USD": 47714.895000000004, "ETH-USD": 1475.925}, "reasons": [], "shadow_equity": 10000.0, "ts": "2026-12-14T00:47:17.246514+00:00", "type": "mark"}
 {"atr": 3336.648355134538, "bar": "2026-12-13", "close": 47568.4, "long": false, "product": "BTC-USD", "ref_open": 47568.4, "sma": 64332.0456, "ts": "2026-12-14T00:47:17.246514+00:00", "type": "decision", "vol30": 0.8609221707024656, "weight": 0.34846355478941415}
 {"atr": 100.83530301977473, "bar": "2026-12-13", "close": 1469.06, "long": false, "product": "ETH-USD", "ref_open": 1468.95, "sma": 1856.0664000000002, "ts": "2026-12-14T00:47:17.246514+00:00", "type": "decision", "vol30": 0.7842641292876268, "weight": 0.38252418897763435}
+{"gap": -0.0006892681929723254, "product": "BTC-USD", "source": "binance", "ts": "2026-12-14T15:32:59.818501+00:00", "type": "crosscheck"}
+{"gap": -0.0005442695222673821, "product": "ETH-USD", "source": "binance", "ts": "2026-12-14T15:32:59.818501+00:00", "type": "crosscheck"}
+{"block_entries": false, "equity": 10000.0, "mode": "ok", "peak": 10000.0, "prices": {"BTC-USD": 47197.634999999995, "ETH-USD": 1468.105}, "reasons": [], "shadow_equity": 10000.0, "ts": "2026-12-14T15:32:59.818501+00:00", "type": "mark"}
