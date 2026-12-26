@@ -1,7 +1,7 @@
 {
  "armed": true,
  "cash": 10000.0,
- "checksum": "a29c8a512a722a5dcce01ed4a3c78815a3e19389f1b67a99917fc1b08b77a6c7",
+ "checksum": "53e72c29f3df9bce0037b2077f2fcb1ee9ab8e698e5f67328e340bb223b911d6",
  "daily_loss_alerted": null,
  "day": "2026-12-26",
  "day_start_equity": 10000.0,
@@ -17,8 +17,8 @@
   "BTC-USD": "2026-12-25",
   "ETH-USD": "2026-12-25"
  },
- "last_run": "2026-12-26T16:17:09.348187+00:00",
- "last_success": "2026-12-26T16:17:09.348187+00:00",
+ "last_run": "2026-12-26T20:48:49.504707+00:00",
+ "last_success": "2026-12-26T20:48:49.504707+00:00",
  "peak_equity": 10000.0,
  "positions": {},
  "shadow": {
