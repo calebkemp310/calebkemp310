@@ -31,3 +31,6 @@
 
 ## 2026-12-28 06:06 UTC
 - Weekly summary: equity $10,000.00 (+0.00% since start), taker-shadow $10,000.00, positions: none (cash).
+
+## 2027-01-01 00:21 UTC
+- PAPER BUY ETH-USD: $954.73 at 1,600.30 (stop 1,345.50, size 38% of sleeve).

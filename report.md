@@ -1,23 +1,25 @@
 # Paper trading report
 
-_Updated 2026-12-31T18:38:40.553191+00:00. Started 2026-11-07._
+_Updated 2027-01-01T00:21:30.731736+00:00. Started 2026-11-07._
 
 | | Value |
 |---|---|
 | Armed | yes |
 | Frozen | no |
-| Equity (maker fills) | $10,000.00 (+0.00%) |
-| Equity (taker shadow) | $10,000.00 (+0.00%) |
-| Drawdown from peak | 0.00% |
-| Last successful run | 2026-12-31T18:38:40.553191+00:00 |
+| Equity (maker fills) | $9,996.21 (-0.04%) |
+| Equity (taker shadow) | $9,990.91 (-0.09%) |
+| Drawdown from peak | -0.04% |
+| Last successful run | 2027-01-01T00:21:30.731736+00:00 |
 
 ## Positions
 
-None: holding cash.
+| Coin | Qty | Entry | Mark | P&L | Stop |
+|---|---|---|---|---|---|
+| ETH-USD | 0.594209 | 1,600.30 | 1,600.35 | +0.00% | 1,345.50 |
 
 ## Tracking vs backtest (DESIGN.md section 9)
 
 | Coin | Signal match | Expected trades | Actual trades | Median fill gap vs open | Worst gap | Stops/kills |
 |---|---|---|---|---|---|---|
 | BTC-USD | yes | 0 | 0 | - | - | 0 |
-| ETH-USD | yes | 0 | 0 | - | - | 0 |
+| ETH-USD | yes | 1 | 1 | 0.198% | 0.198% | 0 |

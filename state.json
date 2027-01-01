@@ -1,11 +1,13 @@
 {
  "armed": true,
- "cash": 10000.0,
- "checksum": "daf6f77eea3ed4e5bcc6687d0c6dc2cacb1c4a5672da116cf60bca091b8c78ab",
+ "cash": 9045.26794504919,
+ "checksum": "d2a010b0f7c1e80ad51313c615399e88958129d799d8f4251182158c9c1d8225",
  "daily_loss_alerted": null,
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "day_start_equity": 10000.0,
- "entries_today": {},
+ "entries_today": {
+  "ETH-USD": 1
+ },
  "errors": {
   "consecutive": 0,
   "recent": [
@@ -14,16 +16,31 @@
  },
  "frozen": false,
  "last_processed_bar": {
-  "BTC-USD": "2026-12-30",
-  "ETH-USD": "2026-12-30"
+  "BTC-USD": "2026-12-31",
+  "ETH-USD": "2026-12-31"
  },
- "last_run": "2026-12-31T18:38:40.553191+00:00",
- "last_success": "2026-12-31T18:38:40.553191+00:00",
+ "last_run": "2027-01-01T00:21:30.731736+00:00",
+ "last_success": "2027-01-01T00:21:30.731736+00:00",
  "peak_equity": 10000.0,
- "positions": {},
+ "positions": {
+  "ETH-USD": {
+   "atr": 84.96768743097073,
+   "entry_px": 1600.3,
+   "entry_time": "2027-01-01T00:21:30.731736+00:00",
+   "qty": 0.5942092899650103,
+   "signal_bar": "2026-12-31",
+   "stop": 1345.496937707088,
+   "weight": 0.38189282198032365
+  }
+ },
  "shadow": {
-  "cash": 10000.0,
-  "positions": {}
+  "cash": 9045.26794504919,
+  "positions": {
+   "ETH-USD": {
+    "entry_px": 1601.2002,
+    "qty": 0.5908939222317433
+   }
+  }
  },
  "start_equity": 10000.0,
  "started": "2026-11-07T12:26:00.646361+00:00",

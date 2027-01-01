@@ -614,3 +614,10 @@
 {"gap": -0.001019000407600279, "product": "BTC-USD", "source": "binance", "ts": "2026-12-31T18:38:40.553191+00:00", "type": "crosscheck"}
 {"gap": -0.0010963675775914616, "product": "ETH-USD", "source": "binance", "ts": "2026-12-31T18:38:40.553191+00:00", "type": "crosscheck"}
 {"block_entries": false, "equity": 10000.0, "mode": "ok", "peak": 10000.0, "prices": {"BTC-USD": 49039.785, "ETH-USD": 1578.795}, "reasons": [], "shadow_equity": 10000.0, "ts": "2026-12-31T18:38:40.553191+00:00", "type": "mark"}
+{"gap": -0.0013605910541998334, "product": "BTC-USD", "source": "binance", "ts": "2027-01-01T00:21:30.731736+00:00", "type": "crosscheck"}
+{"gap": -0.0014003325789874177, "product": "ETH-USD", "source": "binance", "ts": "2027-01-01T00:21:30.731736+00:00", "type": "crosscheck"}
+{"block_entries": false, "equity": 10000.0, "mode": "ok", "peak": 10000.0, "prices": {"BTC-USD": 49382.155, "ETH-USD": 1600.35}, "reasons": [], "shadow_equity": 10000.0, "ts": "2027-01-01T00:21:30.731736+00:00", "type": "mark"}
+{"atr": 2547.24803445822, "bar": "2026-12-31", "close": 49315.76, "long": false, "product": "BTC-USD", "ref_open": 49315.77, "sma": 53520.4766, "ts": "2027-01-01T00:21:30.731736+00:00", "type": "decision", "vol30": 0.9153057377286697, "weight": 0.3277593350878032}
+{"atr": 84.96768743097073, "bar": "2026-12-31", "close": 1597.38, "long": true, "product": "ETH-USD", "ref_open": 1597.13, "sma": 1595.2122, "ts": "2027-01-01T00:21:30.731736+00:00", "type": "decision", "vol30": 0.7855607194823289, "weight": 0.38189282198032365}
+{"approved": true, "kind": "entry", "notional": 954.7320549508091, "product": "ETH-USD", "qty": null, "side": "buy", "ts": "2027-01-01T00:21:30.731736+00:00", "type": "order", "why": "ok"}
+{"ask": 1600.4, "bid": 1600.3, "kind": "entry", "maker_fee": 3.8189282198032366, "maker_gap_vs_open": 0.001984810253391922, "maker_px": 1600.3, "notional": 954.7320549508091, "product": "ETH-USD", "qty": 0.5942092899650103, "ref_open": 1597.13, "shadow_qty": 0.5908939222317433, "side": "buy", "taker_gap_vs_open": 0.002548446275506544, "taker_px": 1601.2002, "ts": "2027-01-01T00:21:30.731736+00:00", "type": "fill"}
