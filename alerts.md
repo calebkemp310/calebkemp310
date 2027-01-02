@@ -34,3 +34,6 @@
 
 ## 2027-01-01 00:21 UTC
 - PAPER BUY ETH-USD: $954.73 at 1,600.30 (stop 1,345.50, size 38% of sleeve).
+
+## 2027-01-02 03:22 UTC
+- PAPER SELL ETH-USD (exit): 0.594209 at 1,542.52.
